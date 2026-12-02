@@ -1,0 +1,9 @@
+torch
+torch_geometric
+networkx
+matplotlib
+numpy
+scikit-learn
+jupyter
+# O notebook 3 (NeighborLoader) também precisa de pyg-lib ou torch-sparse.
+# Veja https://pytorch-geometric.readthedocs.io/en/latest/install/installation.html

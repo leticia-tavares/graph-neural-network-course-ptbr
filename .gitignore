@@ -1,0 +1,7 @@
+# Conjuntos de dados baixados pelos notebooks
+dados/
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
